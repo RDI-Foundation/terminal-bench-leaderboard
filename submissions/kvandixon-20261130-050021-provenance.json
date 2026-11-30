@@ -1,0 +1,22 @@
+{
+  "image_digests": {
+    "/agent": "ghcr.io/kvandixon/bilby-actorii-purple@sha256:47348ec1b29617a8270745dedaf053c8e4affbd2ab803fa7c313260770b52dc8",
+    "/gateway": "ghcr.io/rdi-foundation/agentbeats-gateway@sha256:3f9976889c598092dc4273312ec431cbc48bbe064ff65b5613425f4990bc1d4c",
+    "/green": "ghcr.io/rdi-foundation/terminal-bench-green@sha256:c969a84ec648721d3ecbd62787ef8e1c2ada6ad85a215a275f33aa012cca5f49"
+  },
+  "manifest_digests": {
+    "/": "sha256:n/O8pNtufXek8Bbn38cy9QZeR8F6H7VIMFER7pkP+SE=",
+    "/agent": "sha256:PhVezXDfNe5nMsg66dd2aWzwK4CGvqc4miua7jBersk=",
+    "/gateway": "sha256:Ba99ymNGSymbrF9jGwLfnZaSnzPrw9sTJ5veaYMxV2Q=",
+    "/green": "sha256:3vXQG8IqUc6dZnVrXtftdlOMleyMA5kg3IzUOeLehiw="
+  },
+  "timestamp": "2026-11-30T00:25:17Z",
+  "github_actions": {
+    "run_url": "https://github.com/kvandixon/terminal-bench-leaderboard/actions/runs/46328578521",
+    "ref": "refs/heads/bilby-v440-sse",
+    "sha": "bf11a78a406623faeb7928cad93172755ac57834",
+    "repository_url": "https://github.com/kvandixon/terminal-bench-leaderboard",
+    "workflow_ref": "kvandixon/terminal-bench-leaderboard/.github/workflows/run-scenario.yml@refs/heads/bilby-v440-sse",
+    "workflow_sha": "bf11a78a406623faeb7928cad93172755ac57834"
+  }
+}
